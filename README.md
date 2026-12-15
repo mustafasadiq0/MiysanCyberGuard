@@ -57,6 +57,10 @@ KEYSTORE=/path/cyberguard.jks KEYSTORE_PASS_FILE=/path/ks.pass ./build.sh
 - لم يُجرَّب على هاتف حقيقي أو محاكٍ وقت التسليم.
 - البحث مفاهيمي وليس نموذجاً لغوياً، لذلك قد تحتاج بعض الصياغات البعيدة إلى إعادة صياغة.
 - ملاحق الوثيقة (الاستمارات والمعايير الفنية) غير موجودة في الملف المصدر، فلا يغطيها التطبيق.
-- التطبيق إرشادي، والمرجع هو النص الرسمي للوثيقة.
+- التطبيق إرشادي، والمرجع هو النص الرسمي للوثيقة
+-
+- الترخيص: ترخيص MIT يشمل الشيفرة البرمجية فقط. نص «وثيقة السياسات والمعايير لأمن المعلومات ومشاركة البيانات» في kb/src وassets/kb.dat يعود إلى الجهة الحكومية المُصدِرة، ومُدرج للأغراض التوعوية الداخلية.
+
+License: The MIT license covers the source code only. The policy document text in kb/src and assets/kb.dat belongs to its issuing Iraqi government authority and is included for internal awareness purposes..
 
 إعداد: وحدة الذكاء الاصطناعي والبحث والتطوير — قسم الحاسبة وتقنية المعلومات، شركة نفط ميسان.
